@@ -141,6 +141,10 @@ The implementation uses a median-filtering approach to improve measurement relia
 |---|---|---|
 | ![Medium](images/medium-water.jpeg) | ![Low](images/low-water.jpeg) | ![High](images/high-water.jpeg) |
 
+### Video Demonstration
+
+[▶ Watch the SumpSense Project Demo](videos/SumpSense-Demo.mp4)
+
 ## Known Limitations
 
 - The physical push-button mute may occasionally require multiple attempts to register; Blynk remote mute is the current workaround.
