@@ -128,12 +128,18 @@ The implementation uses a median-filtering approach to improve measurement relia
 
 ## Project Demonstration
 
-*Hardware photographs and demonstration video will be added.*
+### Prototype Setup
+![SumpSense Prototype](images/prototype.jpeg)
 
-- Complete prototype
-- OLED display readings
-- Water-level LED indications
-- Blynk IoT dashboard
+### Hardware Implementation
+![Hardware Close-up](images/hardware.jpeg)
+![Working Hardware](images/working.jpeg)
+
+### Water-Level Indication
+
+| Medium Level | Low Level | High Level |
+|---|---|---|
+| ![Medium](images/medium-water.jpeg) | ![Low](images/low-water.jpeg) | ![High](images/high-water.jpeg) |
 
 ## Known Limitations
 
