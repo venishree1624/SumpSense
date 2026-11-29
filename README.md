@@ -143,7 +143,7 @@ The implementation uses a median-filtering approach to improve measurement relia
 
 ### Video Demonstration
 
-[▶ Watch the SumpSense Project Demo](videos/SumpSense-Demo.mp4)
+[▶ Watch the SumpSense Project Demo](videos/demo.mp4)
 
 ## Known Limitations
 
