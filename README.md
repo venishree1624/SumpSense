@@ -130,7 +130,7 @@ The dashboard displays the water-level readings, system connection status, alarm
 
 | Medium Water | High Water | Low Water |
 |---|---|---|
-| ![Medium](screenshots/blynk-medium-water.jpg) | ![High](screenshots/blynk-high-water.jpg) | ![Low](screenshots/blynk-low-water.jpg) |
+| ![Medium](screenshots/blynk-medium-water.jpeg) | ![High](screenshots/blynk-high-water.jpeg) | ![Low](screenshots/blynk-low-water.jpeg) |
 
 ### Blynk Event Notifications
 
