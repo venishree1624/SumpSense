@@ -35,6 +35,13 @@ flowchart TD
     I <--> J[Blynk Dashboard]
     J -->|Remote Mute| I
 ```
+### System Block Diagram
+
+![SumpSense Block Diagram](docs/SumpSense-Block-Diagram.png)
+
+### Hardware Connection Diagram
+
+![SumpSense Circuit Connections](docs/SumpSense-Circuit-Connections.png)
 
 ## Wokwi Simulation
 
@@ -107,15 +114,35 @@ The system uses the following configured parameters:
 
 ## IoT Integration – Blynk
 
-Blynk Cloud enables remote access to the system through a dashboard.
+Blynk Cloud enables remote monitoring and control of the SumpSense system through a mobile dashboard.
 
-The ESP32 sends:
+The ESP32 transmits:
 - Distance measurements
 - Water-level percentage
 - Current water status
 - Alarm status
 
-The dashboard also supports remote buzzer mute control. Blynk event notifications are configured for low-water and high-water conditions.
+The dashboard provides real-time visualisation of water-level conditions and supports remote buzzer mute control.
+
+### Blynk Dashboard
+
+The dashboard displays the water-level readings, system connection status, alarm status, and water-level indicators.
+
+| Medium Water | High Water | Low Water |
+|---|---|---|
+| ![Medium](screenshots/blynk-medium-water.jpg) | ![High](screenshots/blynk-high-water.jpg) | ![Low](screenshots/blynk-low-water.jpg) |
+
+### Blynk Event Notifications
+
+Blynk event notifications are configured to alert the user when low or high water conditions are detected.
+
+![High Water Alert](screenshots/blynk-high-water-alert.png)
+
+![Low Water Alert](screenshots/blynk-low-water-alert.png)
+
+### Email Notifications
+
+Blynk sends email notifications when high or low water-level conditions are detected, providing an additional alert mechanism.
 
 ## Sensor Data Processing
 
